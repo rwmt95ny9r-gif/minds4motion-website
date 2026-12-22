@@ -17,3 +17,13 @@ Ideen und Inspirationsquellen für zukünftige kreative Arbeiten unter #justcrea
 - Kein Veröffentlichungstermin; keine automatische Planung.
 
 **Quellenstatus:** Der Instagram-Link war beim Erfassen nicht vollständig abrufbar. Inhalt, Urheber, Anzahl der Bilder und Einzelmotive sind daher noch nicht verifiziert. Es wurden keine fremden Bilder archiviert und keine Inhalte rekonstruiert.
+
+## M4M-002 — Project MARE: Disco Mare – Remix-Konzept
+
+- Erfasst: 22.12.2026
+- Status: Idee vorgemerkt; keine Beauftragung oder Veröffentlichung geplant.
+- Wiedervorlage: 15.01.2027
+- Idee: Eine mögliche kreative Zusammenarbeit mit einem externen Musikproduzenten prüfen, um eine emotionale Organic-/Deep-House-Interpretation von „Disco Mare“ (Luca Vasta) zu entwickeln.
+- Künstlerische Leitplanken: mediterrane Leichtigkeit, Nostalgie, warme Pads, organischer Groove, runder Bass, behutsamer Spannungsaufbau; ca. 123 BPM als Ausgangsidee. Atmosphäre und Originalcharakter bewahren, zugleich kreativen Freiraum lassen.
+- Nächste Schritte bei Wiederaufnahme: Rechteklärung und Machbarkeit prüfen, mögliche Zusammenarbeit besprechen, ein kompaktes Producer-Briefing erstellen und Aufwand/Kosten vor einer Entscheidung abstimmen.
+- Keine Umsetzung, Beauftragung oder Veröffentlichung ohne entsprechende Freigaben.
