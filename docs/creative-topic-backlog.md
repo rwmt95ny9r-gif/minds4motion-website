@@ -29,11 +29,11 @@ Ideen und Inspirationsquellen für zukünftige kreative Arbeiten unter #justcrea
 - Keine Umsetzung, Beauftragung oder Veröffentlichung ohne entsprechende Freigaben.
 
 
-## M4M-003 — Körpergefühl / Embodiment
+## M4M-003 — BODY & SOUL / Körpergefühl
 
 - Erfasst: 24.12.2026
 - Status: Inspiration geparkt; Konzept, Format und Aussage offen.
-- Inspirationsquelle: Instagram-Beitrag von @rinzen zu seinen angekündigten bzw. noch unveröffentlichten Track-IDs für 2027; vom Nutzer bereitgestellter Screenshot und begleitende Bildschirmaufnahme im Chat.
+- Inspirationsquellen: Instagram-Beitrag von @rinzen zu seinen angekündigten bzw. noch unveröffentlichten Track-IDs für 2027 (Screenshot) **und das Video der Sportlerin** (vom Nutzer bereitgestellte Bildschirmaufnahme `ScreenRecording_12-24-2026 07-17-46_1.mp4` im Chat). Beide Referenzen sind eigenständige Inspirationsquellen; Zuordnung bzw. Identität der Sportlerin noch offen.
 - Themenimpuls: Körpergefühl, körperliche Wahrnehmung, Verbindung zwischen Musik, Emotion und Bewegung.
 - Kreative Richtung: eigenständige MINDS4MOTION-Interpretation; keine Übernahme fremder Aufnahmen oder Musik ohne entsprechende Berechtigung.
 - Nächste Schritte bei freiwilliger Wiederaufnahme: Referenzen sichten, persönlichen Impuls klären, eigene Bildsprache und ggf. passende Musik entwickeln.
