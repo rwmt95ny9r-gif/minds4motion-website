@@ -48,3 +48,12 @@ Ideen und Inspirationsquellen für zukünftige kreative Arbeiten unter #justcrea
 - Kreative Richtung: eigenständige MINDS4MOTION-Interpretation von Raum und Atmosphäre; keine Kopie des konkreten Architekturentwurfs oder fremden Bildmaterials.
 - Nächste Schritte bei freiwilliger Wiederaufnahme: persönliche Assoziation klären, visuelle Metapher entwickeln, Format festlegen.
 - Kein Veröffentlichungstermin; keine automatische Planung.
+
+## M4M-005 — BRUNETTES DO IT BETTER
+
+- Erfasst: 25.12.2026
+- Status: Inspiration geparkt; Konzept, Format und Aussage offen.
+- Inspirationsquelle: Foto eines schwarz-weißen Horsefeathers-Aufklebers mit dem Schriftzug „BRUNETTES DO IT BETTER“ (IMG_4365.jpeg, im Chat bereitgestellt).
+- Möglicher Themenimpuls (Arbeitshypothese): selbstbewusste, humorvoll-provokante Typografie und persönliche Vorlieben.
+- Kreative Richtung: eigenständige MINDS4MOTION-Interpretation; keine Übernahme fremder Markenlogos.
+- Kein Veröffentlichungstermin; keine automatische Planung.
