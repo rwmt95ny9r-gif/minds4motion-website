@@ -5,7 +5,7 @@ Ideen und Inspirationsquellen für zukünftige kreative Arbeiten unter #justcrea
 ## M4M-001 — Instagram-Karussell als Inspiration für eine eigene Serie
 
 - Erfasst: 28.11.2026
-- Status: Inspiration vorgemerkt; Quellenprüfung und Konzeption offen
+- Status (26.12.2026): 20 Beiträge als eigenständige Serie THE JAPANESE ART OF LIVING produziert; geplanter Serienzeitraum 01.–20.12.2026 abgeschlossen. Einzelne Veröffentlichungen nicht erneut live verifiziert.
 - Quelle: https://www.instagram.com/p/DS5Wk2xjnEh/?img_index=19&igsh=NGVnNWtlc2dzdnho
 - Referenz: Der gesamte verlinkte Instagram-Beitrag einschließlich aller Karussellbilder, nicht nur das im Link ausgewählte Bild.
 - Idee: Die Gedanken, Themen und visuellen Impulse des Beitrags nach vollständiger Sichtung in eine eigenständige MINDS4MOTION-Serie übersetzen. Aus den relevanten Motiven können einzelne, inhaltlich eigenständige Instagram-Beiträge entstehen.
@@ -67,3 +67,45 @@ Ideen und Inspirationsquellen für zukünftige kreative Arbeiten unter #justcrea
 - Möglicher visueller Impuls: eigenständige abstrakte Interpretation miteinander verbundener Linien und Formen in der MINDS4MOTION-Farbwelt. Kein Abdruck der persönlichen Karte oder Unterschrift.
 - Kreative Richtung: FEEL; eigene poetische Interpretation, ohne Festlegung auf konkrete Personen oder Beziehungen.
 - Kein Veröffentlichungstermin; keine automatische Planung.
+
+---
+
+# Creative Archive & Scheduled Content
+
+Stand: 26.12.2026. Ergänzung zum Themenspeicher, keine neue Veröffentlichungsbeauftragung. Termine in Europe/Berlin. Die zuletzt dokumentierten Planungsstände werden von tatsächlich live bestätigten Veröffentlichungen unterschieden.
+
+## Creative Archive
+
+- CREATE — Some things need a form. (produziert)
+- FEEL — Some feelings stay. (produziert)
+- THINK — Some thoughts open worlds. (produziert)
+- Website Launch — minds4motion.com (Veröffentlichung vom Nutzer bestätigt)
+- M4M-001 — The Japanese Art of Living (20 Beiträge produziert; Serienzeitraum 01.–20.12.2026 abgeschlossen)
+
+## The Swedish Art of Living — Metricool
+
+Fünf fertig produzierte und freigegebene Beiträge; zuletzt als automatisch eingeplant dokumentiert. Musik und Stories ergänzt Michael manuell.
+
+| Datum | Uhrzeit | Thema | Track |
+| --- | --- | --- | --- |
+| 02.01.2027 | 15:00 | LAGOM | I / Y — Lane 8 & YOTTO |
+| 03.01.2027 | 15:00 | FIKA | The Home We Built — EMBRZ |
+| 04.01.2027 | 18:00 | FJÄLL | Snow in Gothenburg — Kasbo |
+| 05.01.2027 | 18:00 | VINTERSOL | Shimmer — EMBRZ |
+| 06.01.2027 | 18:00 | ÅRSSKIFTE | Forever, Now — Sultan + Shepard |
+
+## Einzelbeiträge — direkt in Instagram
+
+Die nachfolgenden Termine entsprechen den zuletzt im Chat bestätigten Planungen bzw. Screenshots. Abgelaufene Termine sind kein Nachweis einer erfolgreichen Veröffentlichung. Musiktitel nur bei eindeutiger Zuordnung aufgeführt.
+
+| Datum | Uhrzeit | Thema | Track | Status zum 26.12.2026 |
+| --- | --- | --- | --- | --- |
+| 21.12.2026 | 13:30 | Don't Kill My Vibe | Nicht eindeutig dokumentiert | Termin verstrichen; Veröffentlichung nicht live verifiziert |
+| 24.12.2026 | 13:30 | Two brothers. One passion. | Nicht eindeutig dokumentiert | Termin verstrichen; Veröffentlichung nicht live verifiziert |
+| 27.12.2026 | 13:30 | Wie Liebe geht | Wie Liebe geht — Lucien Voss | Eingeplant |
+| 30.12.2026 | 13:30 | Echoes in the Dark | Oak Creek — Thomas Schwartz, Fausto Fanizza & Phoebe Tsen | Eingeplant |
+| 07.01.2027 | 15:35 | The Art of Simplicity | Nicht eindeutig dokumentiert | Eingeplant |
+| 10.01.2027 | 13:35 | Denk dran. Passt nicht. | Go (Interpret nicht verifiziert) | Eingeplant |
+| 13.01.2027 | 13:35 | There is strength in stillness. | Lunar | Eingeplant |
+
+Metricool-Liveabgleich am 26.12.2026 nicht möglich (Verbindung erfordert erneute Authentifizierung). Direkte Instagram-Termine aus den zuletzt bereitgestellten Screenshots; keine Änderungen an der Veröffentlichungsplanung.
