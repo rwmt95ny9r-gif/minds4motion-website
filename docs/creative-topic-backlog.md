@@ -57,3 +57,13 @@ Ideen und Inspirationsquellen für zukünftige kreative Arbeiten unter #justcrea
 - Möglicher Themenimpuls (Arbeitshypothese): selbstbewusste, humorvoll-provokante Typografie und persönliche Vorlieben.
 - Kreative Richtung: eigenständige MINDS4MOTION-Interpretation; keine Übernahme fremder Markenlogos.
 - Kein Veröffentlichungstermin; keine automatische Planung.
+
+## M4M-006 — CLOSENESS / Nähe und Verbundenheit
+
+- Erfasst: 26.12.2026
+- Status: Inspiration geparkt; Arbeitstitel, Konzept und Format offen.
+- Inspirationsquelle: Zwei Fotos einer Weihnachtskarte, Vorderseite mit abstrakter Aquarellzeichnung und organisch ineinandergreifenden schwarzen und goldenen Linien, Rückseite mit Gedanken zur Nähe in Beziehungen (IMG_4369.jpeg und IMG_4370.jpeg, im Chat bereitgestellt).
+- Inhaltlicher Kern: physische, psychische und emotionale Nähe; Sicherheit und gegenseitige Bedeutung als Grundlage für Nähe; Verbundenheit und Intimität.
+- Möglicher visueller Impuls: eigenständige abstrakte Interpretation miteinander verbundener Linien und Formen in der MINDS4MOTION-Farbwelt. Kein Abdruck der persönlichen Karte oder Unterschrift.
+- Kreative Richtung: FEEL; eigene poetische Interpretation, ohne Festlegung auf konkrete Personen oder Beziehungen.
+- Kein Veröffentlichungstermin; keine automatische Planung.
